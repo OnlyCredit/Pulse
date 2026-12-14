@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300"><defs><linearGradient id="a"><stop stop-color="#101416"/><stop offset="1" stop-color="#163932"/></linearGradient></defs><rect width="1200" height="300" fill="url(#a)"/><g fill="none" stroke="#86f2c4" stroke-width="2"><path d="M450 345 C710 260 875 -60 1240 -35" opacity="0.20"/>
+<path d="M450 349 C710 251 875 -51 1240 -31" opacity="0.22"/>
+<path d="M450 353 C710 242 875 -42 1240 -27" opacity="0.23"/>
+<path d="M450 357 C710 233 875 -33 1240 -23" opacity="0.24"/>
+<path d="M450 361 C710 224 875 -24 1240 -19" opacity="0.26"/>
+<path d="M450 365 C710 215 875 -15 1240 -15" opacity="0.28"/>
+<path d="M450 369 C710 206 875 -6 1240 -11" opacity="0.29"/>
+<path d="M450 373 C710 197 875 3 1240 -7" opacity="0.30"/>
+<path d="M450 377 C710 188 875 12 1240 -3" opacity="0.32"/>
+<path d="M450 381 C710 179 875 21 1240 1" opacity="0.34"/>
+<path d="M450 385 C710 170 875 30 1240 5" opacity="0.35"/>
+<path d="M450 389 C710 161 875 39 1240 9" opacity="0.36"/>
+<path d="M450 393 C710 152 875 48 1240 13" opacity="0.38"/>
+<path d="M450 397 C710 143 875 57 1240 17" opacity="0.40"/>
+<path d="M450 401 C710 134 875 66 1240 21" opacity="0.41"/>
+<path d="M450 405 C710 125 875 75 1240 25" opacity="0.42"/>
+<path d="M450 409 C710 116 875 84 1240 29" opacity="0.44"/>
+<path d="M450 413 C710 107 875 93 1240 33" opacity="0.46"/>
+<path d="M450 417 C710 98 875 102 1240 37" opacity="0.47"/>
+<path d="M450 421 C710 89 875 111 1240 41" opacity="0.48"/>
+<path d="M450 425 C710 80 875 120 1240 45" opacity="0.50"/>
+<path d="M450 429 C710 71 875 129 1240 49" opacity="0.52"/>
+<path d="M450 433 C710 62 875 138 1240 53" opacity="0.53"/>
+<path d="M450 437 C710 53 875 147 1240 57" opacity="0.54"/>
+<path d="M450 441 C710 44 875 156 1240 61" opacity="0.56"/>
+<path d="M450 445 C710 35 875 165 1240 65" opacity="0.57"/>
+<path d="M450 449 C710 26 875 174 1240 69" opacity="0.59"/>
+<path d="M450 453 C710 17 875 183 1240 73" opacity="0.60"/>
+<path d="M450 457 C710 8 875 192 1240 77" opacity="0.62"/>
+<path d="M450 461 C710 -1 875 201 1240 81" opacity="0.64"/>
+<path d="M450 465 C710 -10 875 210 1240 85" opacity="0.65"/>
+<path d="M450 469 C710 -19 875 219 1240 89" opacity="0.67"/>
+<path d="M450 473 C710 -28 875 228 1240 93" opacity="0.68"/>
+<path d="M450 477 C710 -37 875 237 1240 97" opacity="0.70"/>
+<path d="M450 481 C710 -46 875 246 1240 101" opacity="0.71"/>
+<path d="M450 485 C710 -55 875 255 1240 105" opacity="0.73"/></g><path d="M63 134H99L123 74L157 179L180 124H216" stroke="#86f2c4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="13"/><g font-family="Segoe UI,Arial,sans-serif"><text x="249" y="161" fill="white" font-weight="700" font-size="102">Pulse</text><text x="68" y="230" font-size="29" fill="#c5e5da">Memory and storage tools for Windows</text></g></svg>
